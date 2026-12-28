@@ -30,7 +30,7 @@ const handleSubmit = (e) => {
                   </div>
                </Col>
                <Col md={7} className='text-end pe-0'>
-                  <img src='/ImgMuestra1.jpg' alt='ImgMuestra1' className='Img1 img-fluid mt-3 mt-md-5' />
+                  <img src='ImgMuestra1.jpg' alt='ImgMuestra1' className='Img1 img-fluid mt-3 mt-md-5' />
                </Col>
             </Row>
          </Container>

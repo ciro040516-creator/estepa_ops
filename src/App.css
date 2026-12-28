@@ -179,17 +179,6 @@ html, body, #root{
   background-color: #050a30;
 }
 
-@media (max-width: 768px) {
-  .form-grid {
-    grid-template-columns: 1fr;
-  }
-  .form-grid textarea,
-  .form-grid .btn-enviar,
-  .form-grid .form-result {
-    grid-column: span 1;
-  }
-}
-
 
 
 .footer{
@@ -206,6 +195,18 @@ html, body, #root{
   padding: clamp(0.5rem, 0.4vw, 1.5rem);
   font-weight: bold;
   color: #050a30;
+}
+
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-grid textarea,
+  .form-grid .btn-enviar,
+  .form-grid .form-result {
+    grid-column: span 1;
+  }
 }
 
 
