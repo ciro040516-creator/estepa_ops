@@ -1,6 +1,6 @@
 ## Nombre E-commerce : Estepa OPS
 
-Página enfocada al desarrollo de proyectos industriales y petroleros a nivel nacional e internacional. 
+Página enfocada al desarrollo de proyectos industriales, petroleros y mineros a nivel nacional e internacional. 
 
 ## 🛠️ Stack Tecnológico
 
@@ -51,12 +51,9 @@ src/
 
 * **Header:** Seccion de enlace con cada item del navegador que dirige al usuario hacia la opcion requedira.
 * **Main:**Información importante sobre las funciones de la empresa, objetivos y actividades.
-* **Form:** Ediccion de Form. 
+* **Form:** Edición de Form. 
+* **Banners:** Edición de banner.
 * **Footer:** Pie de página con información adicional de la empresa, enlaces secundarios, redes sociales y derechos de autor.  
-
-## 📁 Helpers:
-
-* **Api:** Seccion que contiene datos trabajados con el props.
 
 ## Librerias:
 **React-Bootstrap**

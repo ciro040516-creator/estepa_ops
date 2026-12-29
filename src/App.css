@@ -8,15 +8,15 @@
 html, body, #root{
   font-family: "Montserrat", sans-serif;
   scroll-behavior: smooth;
+  background-color: #050a30;
 }
 
 [id] {
-  scroll-margin-top: 90px;
+  scroll-margin-top: 110px;
 }
 
 .header{
-  background: linear-gradient(180deg,#6B7280 20%, rgb(247, 246, 246) 100%);
-  backdrop-filter: blur(10px);
+  background: linear-gradient(180deg, white 10%, #050a30 100%);
   -webkit-backdrop-filter: blur(10px);
   position: fixed;
   top: 0;
@@ -36,11 +36,11 @@ html, body, #root{
 .nav-header a{
   list-style: none;
   text-decoration: none;
-  color: #050a30;
+  color: white;
  margin: clamp(0px, 0.4vw, 0.5rem);
   padding: clamp(2px, 0.4vw, 0.5rem);
   font-weight: bold;
-  font-size: clamp(0.6rem, 1.3vw, 1.2rem);
+  font-size: clamp(0.5rem, 1.3vw, 1.2rem);
   white-space: nowrap;
 }
 
@@ -53,11 +53,23 @@ html, body, #root{
   text-align: center;
   font-size: clamp(2rem, 4vw, 3rem);
   font-weight: bold;
-  color: #050a30;
+  color: white;
   margin: 2rem 1rem;
-  margin-top: 130px;
+  margin-top: 80px;
 }
 
+.Img1{
+ border-radius: 12px;
+  filter: contrast(1.2) brightness(0.75) saturate(0.85);
+  -webkit-mask-image: 
+    linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: 
+    linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, black 8%, black 92%, transparent 100%);
+  mask-composite: intersect;
+}
 
 .textContainer h3{
   color: #050a30;
@@ -70,7 +82,7 @@ html, body, #root{
 .textContainer p{
    font-size: clamp(0.95rem, 1.5vw, 1.2rem);
   margin: 0.5rem;
-  color: #050a30;
+  color: white;
    line-height: 1.6; 
 }
 
@@ -82,14 +94,21 @@ html, body, #root{
 .textSecond h4{
   font-size: clamp(0.95rem, 1.5vw, 1.2rem);
   font-weight: bold;
-  color: #050a30;
+  color: white;
 }
 
 .textSecond p{
   text-align: start;
   font-size: clamp(0.8rem, 1.4vw, 1rem);
-  color: #050a30;
+  color: white;
   margin-bottom: 0.3rem;
+}
+
+.banner-metricas {
+  background-color: #F57C10;
+  color: #ffffff;
+  width: 100%;
+  margin: 2rem 0;
 }
 
 
@@ -116,6 +135,11 @@ html, body, #root{
   transform: scale(1.2);
 }
 
+.textSecond svg{
+  color: #F57C10;
+  margin: 0.2rem;
+}
+
 .formContact{
   background-color: #6B7280;
 }
@@ -129,18 +153,18 @@ html, body, #root{
 .form-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 15px;
+  gap: 1rem;
   width: 100%;
 }
 
 .form-grid input,
 .form-grid textarea {
   width: 100%;
-  background-color: rgba(0, 0, 0, 0.08); 
+  background-color: white; 
   border: none;
   border-radius: 3px;
   padding: 12px 15px;
-  color: #333333;
+  color: #050a30;
   font-family: inherit;
   font-size: 15px;
   outline: none;
@@ -154,7 +178,8 @@ html, body, #root{
 
 .form-grid input:focus,
 .form-grid textarea:focus {
-  background-color: rgba(0, 0, 0, 0.14);
+  background-color: white;
+  color: #050a30;
 }
 
 .form-grid textarea,
@@ -169,20 +194,41 @@ html, body, #root{
   color: #ffffff;
   border: none;
   border-radius: 3px;
-  padding: 12px 35px;
-  font-size: 15px;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
 
 .form-grid .btn-enviar:hover {
-  background-color: #050a30;
+  background-color: white;
+  color: #050a30;
 }
 
+.footer {
+  width: 100%;
+  min-height: 80px;
+  padding: 1rem 1rem;
+  margin-top: auto;
+  background: linear-gradient(0deg,#F57C10 20%, rgb(247, 246, 246) 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
 
+.footer p {
+  font-size: clamp(0.85rem, 1.2vw, 1rem);
+  text-align: center;
+  font-weight: bold;
+  margin: 0.3rem 0;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.5px;
+}
 
+/*
 .footer{
-  background: linear-gradient(0deg,#6B7280 20%, rgb(247, 246, 246) 100%);
+  background: linear-gradient(0deg, white 20%, #050a30 100%);
   backdrop-filter: blur(5px);
   -webkit-backdrop-filter: blur(5px);
   margin-top: auto;
@@ -194,8 +240,8 @@ html, body, #root{
   margin: clamp(0.5rem, 0.4vw, 1rem);
   padding: clamp(0.5rem, 0.4vw, 1.5rem);
   font-weight: bold;
-  color: #050a30;
-}
+  color: white;
+}*/
 
 
 @media (max-width: 768px) {
